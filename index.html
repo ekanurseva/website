@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Belajar Website untuk Pemula</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            margin: 0;
+            background: linear-gradient(to right, #74ebd5, #ACB6E5);
+        }
+
+        header {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            margin: 20px 0;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #2c3e50;
+        }
+
+        img {
+            max-width: 100%;
+            border-radius: 10px;
+            margin-top: 10px;
+        }
+
+        ul {
+            line-height: 1.8;
+        }
+
+        .highlight {
+            background: #ffeaa7;
+            padding: 10px;
+            border-radius: 8px;
+            margin-top: 10px;
+        }
+
+        .code {
+            background: #2d3436;
+            color: #00ffcc;
+            padding: 15px;
+            border-radius: 10px;
+            overflow-x: auto;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #2c3e50;
+            color: white;
+        }
+
+        button {
+            padding: 10px 15px;
+            border: none;
+            border-radius: 10px;
+            background: #0984e3;
+            color: white;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #74b9ff;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🌐 Belajar Website Itu Seru!</h1>
+    <p>Materi Dasar HTML untuk Pemula (SMP)</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>📖 Apa itu Website?</h2>
+        <p>
+            Website adalah halaman yang bisa kita buka di internet, seperti Google, YouTube, atau Instagram.
+        </p>
+
+        <div class="highlight">
+            💡 Website dibuat dengan 3 teknologi utama:
+            <b>HTML, CSS, dan JavaScript</b>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>🧠 Perbedaan HTML, CSS, dan JavaScript</h2>
+        <img src="Website.png" alt="HTML CSS JS">
+
+        <ul>
+            <li><b>HTML</b> = kerangka (tulang)</li>
+            <li><b>CSS</b> = tampilan (kulit & warna)</li>
+            <li><b>JavaScript</b> = otak (interaksi)</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>💻 Struktur Dasar HTML</h2>
+
+        <div class="code">
+&lt;!DOCTYPE html&gt;<br>
+&lt;html&gt;<br>
+&lt;head&gt;<br>
+&nbsp;&nbsp;&lt;title&gt;Website Saya&lt;/title&gt;<br>
+&lt;/head&gt;<br>
+&lt;body&gt;<br>
+&nbsp;&nbsp;&lt;h1&gt;Halo Dunia!&lt;/h1&gt;<br>
+&lt;/body&gt;<br>
+&lt;/html&gt;
+        </div>
+
+        <p>HTML selalu dimulai dari <b>&lt;html&gt;</b> dan berakhir di <b>&lt;/html&gt;</b>.</p>
+    </div>
+
+    <div class="card">
+        <h2>🏷️ Tag Penting HTML</h2>
+        <ul>
+            <li>&lt;h1&gt; → Judul</li>
+            <li>&lt;p&gt; → Paragraf</li>
+            <li>&lt;img&gt; → Gambar</li>
+            <li>&lt;a&gt; → Link</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>✨ Contoh Sederhana</h2>
+
+        <div class="code">
+&lt;h1&gt;Halo!&lt;/h1&gt;<br>
+&lt;p&gt;Saya sedang belajar coding&lt;/p&gt;<br>
+&lt;a href="https://google.com"&gt;Buka Google&lt;/a&gt;
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>🎮 Coba Interaksi!</h2>
+        <p>Klik tombol di bawah ini:</p>
+
+        <button onclick="alert('Selamat! Kamu mulai belajar coding 🚀')">
+            Klik Aku
+        </button>
+    </div>
+
+    <div class="card">
+        <h2>🔥 Kesimpulan</h2>
+        <p>
+            HTML adalah dasar dari semua website.  
+            Dengan belajar HTML, kamu sudah selangkah jadi programmer!
+        </p>
+
+        <div class="highlight">
+            🚀 Coding itu bukan sulit, yang penting <b>terus mencoba!</b>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p>Belajar Coding Itu Menyenangkan 😄</p>
+</footer>
+
+</body>
+</html>
